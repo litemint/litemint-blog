@@ -1,0 +1,84 @@
+baseURL = "https://blog.litemint.com/"
+languageCode = "en"
+title = "Litemint — blog"
+theme = ["PaperMod"]
+enableRobotsTXT = true
+
+[taxonomies]
+  author = "authors"
+  tag = "tags"
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  defaultTheme = "dark"
+  ShowReadingTime = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowAuthor = true
+  images = ["https://cdn.litemint.com/static/banner-blog.png"]
+
+[params.footer]
+  startYear = 2025
+  tagline = "Reporting from the #dev front"
+  hideCopyright = true
+  text = "© 2026 LITEMINT LLC — All rights reserved [RSS](/index.xml)"
+  poweredBy = ""
+
+# --- Home Info Mode ---
+[params.homeInfoParams]
+  Title = "Litemint — blog"
+  Content = """[**Litemint**](https://litemint.com) builds frontier experiences for players and creators who choose the unbeaten path. This blog covers everything: game design, marketplace updates, new features, and the code behind it all.
+&nbsp;\n
+&nbsp;\n
+Reporting from the #dev front."""
+
+# --- Social icons ---
+[[params.socialIcons]]
+  name = "discord"
+  url  = "https://litemint.gg"
+
+[[params.socialIcons]]
+  name = "github"
+  url  = "https://github.com/litemint"
+
+[[params.socialIcons]]
+  name = "x"
+  url  = "https://x.com/liteminthq"
+
+[[params.socialIcons]]
+  name = "instagram"
+  url  = "https://instagram.com/litemint.store"
+
+[[params.socialIcons]]
+  name = "youtube"
+  url  = "https://www.youtube.com/@litemint"
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url  = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Posts"
+    url  = "/posts/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Tags"
+    url  = "/tags/"
+    weight = 3
+
+  [[menu.main]]
+    name = "litemint.com"
+    url  = "https://litemint.com"
+    weight = 4

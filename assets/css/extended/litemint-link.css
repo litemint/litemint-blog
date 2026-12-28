@@ -1,0 +1,30 @@
+/* litemint.com menu button, same style as the pagination buttons. */
+#menu a[href^="https://litemint.com"] {
+    display: inline-block;
+    color: var(--theme);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 34px;
+    background: var(--primary);
+    border-radius: 17px;
+    padding: 0 16px;
+}
+
+#menu a[href^="https://litemint.com"]:hover {
+    opacity: 0.85;
+}
+
+.home-info .entry-content a {
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+}
+
+@media screen and (max-width: 480px) {
+    #menu li + li {
+        margin-inline-start: 16px;
+    }
+
+    #menu a[href^="https://litemint.com"] {
+        padding: 0 12px;
+    }
+}
