@@ -1,0 +1,50 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content">
+        {{ .Content | markdownify }}
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" .AlignSocialIconsTo) }}
+    </footer>
+</article>
+
+<section class="lb-videos" aria-label="Videos">
+    {{- range .gallery }}
+    <a class="lb-video" href="{{ .url }}" data-id="{{ .id }}" target="_blank" rel="noopener" aria-label="{{ .title }}">
+        <video src="{{ .src }}" autoplay loop muted playsinline></video>
+    </a>
+    {{- end }}
+</section>
+<template id="lb-youtube">{{ partial "svg.html" (dict "name" "youtube") }}</template>
+
+<section class="lb-live" aria-label="Cyberbrawl and Discord">
+    <div class="lb-card">
+        <header class="lb-head">Latest Cyberbrawl Matches<a class="lb-btn" href="https://cyberbrawl.io" target="_blank" rel="noopener">Play</a></header>
+        <ul class="lb-matches" id="lb-matches"></ul>
+        <div class="lb-stores">
+            {{ partial "home_store.html" (dict "store" "google" "url" "https://play.google.com/store/apps/details?id=com.litemint.cyberbrawl") }}
+            {{ partial "home_store.html" (dict "store" "microsoft" "url" "https://apps.microsoft.com/detail/9N43TPHZ8G86") }}
+        </div>
+    </div>
+    <div class="lb-side">
+        <div class="lb-card lb-discord">
+            <header class="lb-head">{{ partial "svg.html" (dict "name" "discord") }}Discord<a class="lb-btn" href="https://litemint.gg" target="_blank" rel="noopener">Join</a></header>
+            <p id="lb-counts">&nbsp;</p>
+        </div>
+        <div class="lb-card lb-app">
+            <header class="lb-head"><img src="{{ "img/litemint-mark.svg" | relURL }}" alt="">Litemint App<a class="lb-btn" href="https://app.litemint.com" target="_blank" rel="noopener">Open</a></header>
+            <p>Your gateway to a new frontier in gaming</p>
+            <div class="lb-stores">
+                {{ partial "home_store.html" (dict "store" "google" "url" "https://play.google.com/store/apps/details?id=com.litemint.app") }}
+            </div>
+        </div>
+    </div>
+</section>
+
+{{- with resources.Get "js/home.js" | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end }}
+{{- end -}}

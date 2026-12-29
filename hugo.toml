@@ -36,10 +36,25 @@ enableRobotsTXT = true
 # --- Home Info Mode ---
 [params.homeInfoParams]
   Title = "Litemint — blog"
-  Content = """[**Litemint**](https://litemint.com) builds frontier experiences for players and creators who choose the unbeaten path. This blog covers everything: game design, marketplace updates, new features, and the code behind it all.
-&nbsp;\n
-&nbsp;\n
-Reporting from the #dev front."""
+  Content = "[**Litemint**](https://litemint.com) builds frontier experiences for players and creators who venture off the beaten path. Our blog explores game design, player-driven markets, new features, and the technology behind it all."
+
+[[params.homeInfoParams.gallery]]
+  title = "Cyberbrawl Trailer"
+  src   = "https://cdn.litemint.com/static/litemint-blog-1.mp4"
+  url   = "https://www.youtube.com/watch?v=cz3258DuyK8"
+  id    = "cz3258DuyK8"
+
+[[params.homeInfoParams.gallery]]
+  title = "Designing a game crafting economy"
+  src   = "https://cdn.litemint.com/static/litemint-blog-2.mp4"
+  url   = "https://www.youtube.com/watch?v=pLJbe--LH5s"
+  id    = "pLJbe--LH5s"
+
+[[params.homeInfoParams.gallery]]
+  title = "Cyberbrawl Grand Finals"
+  src   = "https://cdn.litemint.com/static/litemint-blog-3.mp4"
+  url   = "https://www.youtube.com/watch?v=BPIWHTJ0FjQ"
+  id    = "BPIWHTJ0FjQ"
 
 # --- Social icons ---
 [[params.socialIcons]]
